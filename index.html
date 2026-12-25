@@ -31,6 +31,12 @@
 <body>
 
     <img src="IMG_6878.png" alt="Моє зображення">
-
+<script>
+  document.addEventListener('click', function () {
+    var el = document.documentElement;
+    var full = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (full) full.call(el);
+  });
+</script>
 </body>
 </html>
